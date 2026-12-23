@@ -1,8 +1,8 @@
-import "@formatjs/intl-locale/polyfill";
-import "@formatjs/intl-displaynames/polyfill";
-import "@formatjs/intl-displaynames/locale-data/en";
-import "@formatjs/intl-displaynames/locale-data/fr";
-import "@formatjs/intl-displaynames/locale-data/es";
+import "@formatjs/intl-locale/polyfill.js";
+import "@formatjs/intl-displaynames/polyfill.js";
+import "@formatjs/intl-displaynames/locale-data/en.js";
+import "@formatjs/intl-displaynames/locale-data/fr.js";
+import "@formatjs/intl-displaynames/locale-data/es.js";
 
 import { root } from "@lynx-js/react";
 
