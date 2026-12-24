@@ -1,21 +1,38 @@
-## Rspeedy project
+# Lynx and React + Intlayer template
 
-This is a ReactLynx project bootstrapped with `create-rspeedy`.
+A Lynx mobile app in English, French and Spanish, with a language switcher.
 
-## Getting Started
+[Setup guide](https://intlayer.org/doc/environment/lynx-and-react) · [Intlayer on GitHub](https://github.com/aymericzip/intlayer)
 
-First, install the dependencies:
+## Get started
 
-```bash
-pnpm install
+```sh
+git clone https://github.com/aymericzip/intlayer-lynx-template.git my-app
+cd my-app
+npm install
+npm run dev
 ```
 
-Then, run the development server:
+Scan the QR code with the [LynxExplorer](https://lynxjs.org/guide/start/quick-start.html) app.
 
-```bash
-pnpm run dev
-```
+## Make it yours
 
-Scan the QRCode in the terminal with your LynxExplorer App to see the result.
+| To                       | Do this                                                                              |
+| ------------------------ | ------------------------------------------------------------------------------------ |
+| Change a text            | Edit [`src/app.content.tsx`](./src/app.content.tsx), or any other `*.content` file   |
+| Add or remove a language | Edit `locales` in [`intlayer.config.ts`](./intlayer.config.ts)                       |
+| Translate missing texts  | `npx intlayer fill` ([AI provider setup](https://intlayer.org/doc/concept/cli/fill)) |
 
-You can start editing the page by modifying `src/App.tsx`. The page auto-updates as you edit the file.
+## Why Intlayer
+
+- Each component keeps its texts in a file beside it, and TypeScript flags a missing or misspelled key.
+- Missing translations are filled by the AI provider you choose, with your own key.
+
+[Read more about Intlayer](https://intlayer.org/doc/why)
+
+## Going further
+
+- [Step-by-step guide](https://intlayer.org/doc/environment/lynx-and-react)
+- [Everything a content file can do](https://intlayer.org/doc/concept/content)
+- [Configuration options](https://intlayer.org/doc/concept/configuration)
+- [Discord](https://discord.gg/7uxamYVeCk) for questions, [GitHub issues](https://github.com/aymericzip/intlayer/issues) for bugs
